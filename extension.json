@@ -8,7 +8,7 @@
 	"namemsg": "gravatar-extensionname",
 	"license-name": "MIT",
 	"requires": {
-		"MediaWiki": ">=1.44.0"
+		"MediaWiki": ">=1.48.0"
 	},
 	"MessagesDirs": {
 		"Gravatar": [
@@ -35,8 +35,7 @@
 		}
 	},
 	"ResourceFileModulePaths": {
-		"localBasePath": "resources",
-		"remoteExtPath": "Gravatar/resources"
+		"localBasePath": "resources"
 	},
 	"AutoloadNamespaces": {
 		"MediaWiki\\Extension\\Gravatar\\": "src/"

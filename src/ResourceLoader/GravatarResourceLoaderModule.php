@@ -21,19 +21,15 @@ class GravatarResourceLoaderModule extends ResourceLoaderFileModule {
 	 * @inheritDoc
 	 *
 	 * @param array $options
-	 * @param string|null $localBasePath
-	 * @param string|null $remoteBasePath
 	 * @param GravatarLookup|null $gravatarLookup
 	 * @param Config|null $gravatarConfig
 	 */
 	public function __construct(
 		array $options = [],
-		?string $localBasePath = null,
-		?string $remoteBasePath = null,
 		?GravatarLookup $gravatarLookup = null,
 		?Config $gravatarConfig = null
 	) {
-		parent::__construct( $options, $localBasePath, $remoteBasePath );
+		parent::__construct( $options );
 
 		$this->gravatarLookup = $gravatarLookup ?? MediaWikiServices::getInstance()
 				->getService( 'GravatarLookup' );

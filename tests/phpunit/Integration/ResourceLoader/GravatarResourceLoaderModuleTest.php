@@ -20,8 +20,6 @@ class GravatarResourceLoaderModuleTest extends MediaWikiIntegrationTestCase {
 
 		$module = new GravatarResourceLoaderModule(
 			[],
-			'',
-			'',
 			$lookup,
 			new HashConfig( [
 				'GravatarIgnoredSkins' => []
